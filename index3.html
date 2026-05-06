@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT10 - Photos</title>
+    <style>
+        :root { 
+            --moss: #606C38; 
+            --dark: #283618; 
+            --earth: #DDA15E;
+             --cream: #FEFAE0;
+             }
+
+        body { 
+            background: var(--cream); 
+            font-family: 'Poppins', sans-serif;
+             min-height: 100vh; 
+             display: flex; 
+             flex-direction: column;
+             }
+        
+        .navbar {
+            background: white; 
+            margin: 20px auto; 
+            border-radius: 50px; 
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); padding: 10px 20px;
+         }
+
+        .nav-link { 
+            color: var(--dark) ; 
+            font-weight: 600; 
+            padding: 8px 20px ; 
+            border-radius: 20px;
+             transition: 0.3s; 
+            }
+
+        .nav-link:hover {
+             background: var(--moss);
+            color: white;
+         }
+
+        .active-nav {
+             background: var(--earth); 
+             color: white ;
+             }
+
+        .container {
+             max-width: 900px;
+            text-align: center; 
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        @media (max-width: 992px) {
+            .photo-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .photo-card { 
+        background: white;
+        padding: 15px;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        border: 1px solid #eee;
+     }
+
+        .photo-card img {
+        width: 100%;
+        border-radius: 15px;
+        height: 180px;
+        object-fit: cover;
+    }
+        .desc {
+        margin-top: 10px;
+        font-size: 0.9rem;
+        color: var(--dark);
+        font-weight: 500;
+     }
+        
+    footer {
+        margin-top: auto;
+        text-align: center;
+        padding: 20px;
+        color: var(--earth);
+        font-size: 0.9rem;
+        background: var(--dark);
+    }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand">
+        <div class="navbar-nav mx-auto">
+            <a class="nav-link" href="index.html">Classmates</a>
+            <a class="nav-link" href="index2.html">Attendance</a>
+            <a class="nav-link active-nav" href="index3.html">Photos</a>
+        </div>
+    </nav>
+
+    <div class="container mx-auto">
+        <h1 style="color: var(--dark); font-weight: bold;">10 - Topaz  Class Activities</h1>
+        <div id="photo-grid" class="photo-grid"></div>
+    </div>
+
+    <footer>
+         FABUL-LIGAS || ICT10 Project<br>Fourth Quarter AY 2025-2026
+    </footer>
+
+    <py-script src="main3.py"></py-script>
+</body>
+</html>
